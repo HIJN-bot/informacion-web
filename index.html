@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Página Web — Historia, Estructura y Conceptos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Web<span>.</span>Dev</div>
+  <ul class="nav-links">
+    <li><a href="#concepto">Concepto</a></li>
+    <li><a href="#estructura">Estructura</a></li>
+    <li><a href="#tecnologias">Tecnologías</a></li>
+    <li><a href="#historia">Historia</a></li>
+    <li><a href="#anatomia">Anatomía</a></li>
+    <li><a href="#tipos">Tipos</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+
+  <div class="hero-label">Guía completa</div>
+  <h1 class="hero-title">
+    La <em>Página</em>
+    <span class="line2">Web</span>
+  </h1>
+  <p class="hero-sub">
+    Conceptos fundamentales, estructura interna, tecnologías clave
+    y el fascinante desarrollo histórico de la web moderna.
+  </p>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    scroll
+  </div>
+</section>
+
+<!-- CONCEPTO -->
+<section id="concepto">
+  <div class="container">
+    <div class="section-label">01 — Fundamentos</div>
+    <h2 class="section-title">¿Qué es una <span>Página Web</span>?</h2>
+    <div class="concepto-grid reveal">
+      <div class="concepto-text">
+        <p>Una <strong>página web</strong> es un documento digital escrito en lenguajes como <strong>HTML, CSS y JavaScript</strong>, accesible a través de Internet mediante un navegador web. Es la unidad básica de información en la World Wide Web.</p>
+        <p>Cada página posee una dirección única llamada <strong>URL</strong> (Uniform Resource Locator), que permite a los usuarios y otros documentos hacer referencia a ella de forma precisa.</p>
+        <p>A diferencia de un documento estático, una página web moderna puede contener elementos <strong>interactivos, multimedia</strong> y contenido dinámico generado en tiempo real desde servidores o APIs.</p>
+        <p>Un conjunto de páginas web interconectadas bajo un mismo dominio conforma lo que llamamos un <strong>sitio web</strong>.</p>
+      </div>
+      <div class="concepto-card-stack">
+        <div class="code-card">
+          <div class="card-header"><div class="dot r"></div><div class="dot y"></div><div class="dot g"></div></div>
+          <span class="cm">&lt;!-- documento.html --&gt;</span>
+        </div>
+        <div class="code-card">
+          <div class="card-header"><div class="dot r"></div><div class="dot y"></div><div class="dot g"></div></div>
+          <span class="tag">&lt;!DOCTYPE</span> <span class="attr">html</span><span class="tag">&gt;</span><br>
+          <span class="tag">&lt;html</span> <span class="attr">lang</span>=<span class="val">"es"</span><span class="tag">&gt;</span>
+        </div>
+        <div class="code-card">
+          <div class="card-header"><div class="dot r"></div><div class="dot y"></div><div class="dot g"></div></div>
+          <span class="tag">&lt;!DOCTYPE</span> <span class="attr">html</span><span class="tag">&gt;</span><br>
+          <span class="tag">&lt;html</span> <span class="attr">lang</span>=<span class="val">"es"</span><span class="tag">&gt;</span><br>
+          &nbsp;<span class="tag">&lt;head&gt;</span><br>
+          &nbsp;&nbsp;<span class="tag">&lt;meta</span> <span class="attr">charset</span>=<span class="val">"UTF-8"</span><span class="tag">/&gt;</span><br>
+          &nbsp;&nbsp;<span class="tag">&lt;title&gt;</span><span class="kw">Mi Página</span><span class="tag">&lt;/title&gt;</span><br>
+          &nbsp;<span class="tag">&lt;/head&gt;</span><br>
+          &nbsp;<span class="tag">&lt;body&gt;</span><br>
+          &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span><span class="kw">Hola Mundo</span><span class="tag">&lt;/h1&gt;</span><br>
+          &nbsp;<span class="tag">&lt;/body&gt;</span><br>
+          <span class="tag">&lt;/html&gt;</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTRUCTURA -->
+<section id="estructura">
+  <div class="container">
+    <div class="section-label">02 — Arquitectura</div>
+    <h2 class="section-title reveal">Estructura y <span>Partes</span></h2>
+    <div class="estructura-layout">
+      <div class="tree-nav reveal">
+        <div style="font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem;">Árbol del documento</div>
+        <div class="tree-item"><div class="tree-icon" style="background:rgba(232,197,71,0.1);">📄</div><div><div class="tree-name">&lt;html&gt;</div><div class="tree-desc">Raíz del documento</div></div></div>
+        <div class="tree-item" style="padding-left:1.2rem"><div class="tree-icon" style="background:rgba(196,123,255,0.1);">🧠</div><div><div class="tree-name">&lt;head&gt;</div><div class="tree-desc">Metadatos e instrucciones</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(71,232,197,0.1);">🔖</div><div><div class="tree-name">&lt;title&gt;</div><div class="tree-desc">Título de la pestaña</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(71,232,197,0.1);">⚙️</div><div><div class="tree-name">&lt;meta&gt;</div><div class="tree-desc">SEO, charset, viewport</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(71,232,197,0.1);">🎨</div><div><div class="tree-name">&lt;link&gt; / &lt;style&gt;</div><div class="tree-desc">Estilos CSS</div></div></div>
+        <div class="tree-item" style="padding-left:1.2rem"><div class="tree-icon" style="background:rgba(255,126,179,0.1);">👁️</div><div><div class="tree-name">&lt;body&gt;</div><div class="tree-desc">Contenido visible</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(255,126,179,0.1);">🏗️</div><div><div class="tree-name">&lt;header&gt;</div><div class="tree-desc">Cabecera y nav</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(255,126,179,0.1);">📰</div><div><div class="tree-name">&lt;main&gt;</div><div class="tree-desc">Contenido principal</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(255,126,179,0.1);">📋</div><div><div class="tree-name">&lt;footer&gt;</div><div class="tree-desc">Pie de página</div></div></div>
+        <div class="tree-item" style="padding-left:2.4rem"><div class="tree-icon" style="background:rgba(232,197,71,0.1);">⚡</div><div><div class="tree-name">&lt;script&gt;</div><div class="tree-desc">JavaScript</div></div></div>
+      </div>
+      <div class="parts-grid">
+        <div class="part-card reveal">
+          <div class="part-card-icon">🏗️</div>
+          <div class="part-card-title">DOCTYPE &amp; &lt;html&gt;</div>
+          <span class="part-card-tag tag-html">HTML</span>
+          <p>La declaración DOCTYPE indica al navegador la versión de HTML. La etiqueta &lt;html&gt; es el elemento raíz que engloba todo el documento.</p>
+          <div class="code-snippet"><span class="tag">&lt;!DOCTYPE html&gt;</span><br><span class="tag">&lt;html</span> <span class="attr">lang</span>=<span class="val">"es"</span><span class="tag">&gt;</span></div>
+        </div>
+        <div class="part-card reveal">
+          <div class="part-card-icon">🧠</div>
+          <div class="part-card-title">La sección &lt;head&gt;</div>
+          <span class="part-card-tag tag-meta">META</span>
+          <p>Contiene metadatos invisibles para el usuario: charset, viewport, título, descripción SEO, vínculos a estilos y scripts externos.</p>
+          <div class="code-snippet"><span class="tag">&lt;meta</span> <span class="attr">name</span>=<span class="val">"description"</span><br><span class="attr">content</span>=<span class="val">"Mi sitio"</span><span class="tag">/&gt;</span></div>
+        </div>
+        <div class="part-card reveal">
+          <div class="part-card-icon">🎨</div>
+          <div class="part-card-title">CSS — Estilos</div>
+          <span class="part-card-tag tag-css">CSS</span>
+          <p>Cascading Style Sheets controla la presentación visual: colores, tipografía, márgenes, animaciones y el diseño responsivo de todos los elementos.</p>
+          <div class="code-snippet"><span class="attr">body</span> {<br>&nbsp;<span class="kw">font-family</span>: <span class="val">sans-serif</span>;<br>&nbsp;<span class="kw">color</span>: <span class="val">#333</span>;<br>}</div>
+        </div>
+        <div class="part-card reveal">
+          <div class="part-card-icon">⚡</div>
+          <div class="part-card-title">JavaScript — Lógica</div>
+          <span class="part-card-tag tag-js">JS</span>
+          <p>Añade interactividad y dinamismo. Manipula el DOM, responde a eventos del usuario, realiza peticiones asíncronas y ejecuta lógica del lado del cliente.</p>
+          <div class="code-snippet"><span class="kw">document</span>.querySelector(<span class="val">'h1'</span>)<br>.addEventListener(<span class="val">'click'</span>, () => {<br>&nbsp;<span class="cm">// acción</span><br>});</div>
+        </div>
+        <div class="part-card reveal">
+          <div class="part-card-icon">🏛️</div>
+          <div class="part-card-title">Semántica HTML5</div>
+          <span class="part-card-tag tag-html">HTML5</span>
+          <p>Etiquetas como &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt; y &lt;footer&gt; dan significado estructural al contenido, mejorando accesibilidad y SEO.</p>
+          <div class="code-snippet"><span class="tag">&lt;main&gt;</span><br>&nbsp;<span class="tag">&lt;article&gt;</span>...<span class="tag">&lt;/article&gt;</span><br><span class="tag">&lt;/main&gt;</span></div>
+        </div>
+        <div class="part-card reveal">
+          <div class="part-card-icon">🌐</div>
+          <div class="part-card-title">URL &amp; Protocolo</div>
+          <span class="part-card-tag tag-meta">HTTP</span>
+          <p>El protocolo HTTP/HTTPS define cómo viaja el documento desde el servidor al navegador. La URL identifica la ubicación única de cada recurso en la red.</p>
+          <div class="code-snippet"><span class="val">https://</span><span class="kw">dominio</span>.com<span class="attr">/ruta/</span><br><span class="cm">#fragmento?param=val</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECNOLOGÍAS -->
+<section id="tecnologias">
+  <div class="container">
+    <div class="section-label">03 — Stack Tecnológico</div>
+    <h2 class="section-title reveal">Las <span>Tecnologías</span> Fundamentales</h2>
+
+    <div class="tech-row reveal">
+      <div class="tech-pill"><div class="badge" style="background:rgba(255,126,179,0.15);">🧱</div><div class="tech-info"><strong>HTML5</strong><span>Estructura y semántica</span></div></div>
+      <div class="tech-pill"><div class="badge" style="background:rgba(71,232,197,0.15);">🎨</div><div class="tech-info"><strong>CSS3</strong><span>Estilos y animaciones</span></div></div>
+      <div class="tech-pill"><div class="badge" style="background:rgba(232,197,71,0.15);">⚡</div><div class="tech-info"><strong>JavaScript</strong><span>Interactividad</span></div></div>
+      <div class="tech-pill"><div class="badge" style="background:rgba(196,123,255,0.15);">🌐</div><div class="tech-info"><strong>HTTP/HTTPS</strong><span>Protocolo de red</span></div></div>
+      <div class="tech-pill"><div class="badge" style="background:rgba(135,206,235,0.15);">📦</div><div class="tech-info"><strong>APIs REST</strong><span>Datos del servidor</span></div></div>
+    </div>
+
+    <div class="tech-big-grid">
+      <div class="tech-card reveal">
+        <div class="tech-card-num">01</div>
+        <div class="tech-card-title">HTML — HyperText Markup Language</div>
+        <p>Creado por Tim Berners-Lee en 1991. Es el lenguaje de marcado que define la estructura y el significado del contenido web. La versión actual, HTML5 (2014), añade soporte nativo para audio, video, canvas, formularios avanzados y semántica mejorada.</p>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-card-num">02</div>
+        <div class="tech-card-title">CSS — Cascading Style Sheets</div>
+        <p>Propuesto por Håkon Wium Lie en 1994 e implementado en 1996. Separa la presentación del contenido. CSS3 introdujo transiciones, animaciones, flexbox, grid y variables, convirtiendo la web en una plataforma de diseño visual completa.</p>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-card-num">03</div>
+        <div class="tech-card-title">JavaScript — El lenguaje de la Web</div>
+        <p>Creado por Brendan Eich en solo 10 días en 1995 para Netscape. Hoy es el único lenguaje nativo del navegador. Con Node.js, también corre en el servidor. Frameworks como React, Vue y Angular lo han transformado en la base del desarrollo web moderno.</p>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-card-num">04</div>
+        <div class="tech-card-title">HTTP &amp; HTTPS</div>
+        <p>El Hypertext Transfer Protocol (1991) es el protocolo de comunicación entre cliente y servidor. HTTPS añade cifrado TLS/SSL para proteger los datos en tránsito. HTTP/2 y HTTP/3 mejoraron dramáticamente la velocidad de carga con multiplexación y QUIC.</p>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-card-num">05</div>
+        <div class="tech-card-title">DOM — Document Object Model</div>
+        <p>El DOM es la representación en memoria del documento HTML como un árbol de objetos. Permite a JavaScript leer y modificar dinámicamente la estructura, contenido y estilos de la página en tiempo real, sin necesidad de recargar el documento completo.</p>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-card-num">06</div>
+        <div class="tech-card-title">Servidores &amp; Hosting</div>
+        <p>Los servidores web (Apache, Nginx, Cloudflare) alojan y sirven los archivos al navegador. El modelo cliente-servidor define que el navegador solicita un recurso y el servidor lo entrega. El hosting puede ser compartido, VPS, dedicado o en la nube (AWS, Vercel, Netlify).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia">
+  <div class="container">
+    <div class="section-label">04 — Línea del Tiempo</div>
+    <h2 class="section-title reveal">Desarrollo <span>Histórico</span></h2>
+    <div class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Origen</div>
+        <div class="tl-year">1989</div>
+        <div class="tl-event">Tim Berners-Lee propone la World Wide Web</div>
+        <p class="tl-detail">El científico británico del CERN escribe el documento "Information Management: A Proposal", en el que describe un sistema de hipertexto distribuido para compartir información entre investigadores. El concepto de enlace entre documentos cambia la historia.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Primera web</div>
+        <div class="tl-year">1991</div>
+        <div class="tl-event">Nace la primera página web del mundo</div>
+        <p class="tl-detail">El 6 de agosto de 1991, Berners-Lee publica la primera página web en info.cern.ch. Era solo texto, sin imágenes ni estilos. También lanza HTML y el protocolo HTTP. El primer servidor web fue una computadora NeXT en el CERN.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Gráficos</div>
+        <div class="tl-year">1993</div>
+        <div class="tl-event">Mosaic — el primer navegador gráfico popular</div>
+        <p class="tl-detail">El NCSA lanza Mosaic, el primer navegador capaz de mostrar imágenes junto al texto. Esto democratiza la web al hacerla visualmente accesible. En un año, el tráfico web crece un 341,634%. Netscape nace como evolución directa de Mosaic.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Estilos</div>
+        <div class="tl-year">1996</div>
+        <div class="tl-event">CSS 1 — separación de contenido y diseño</div>
+        <p class="tl-detail">El W3C publica CSS Level 1. Por primera vez los desarrolladores pueden controlar la presentación sin mezclarla con el HTML. Ese mismo año, JavaScript 1.0 ya está en casi todos los navegadores y la web comienza a ser interactiva.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Dinamismo</div>
+        <div class="tl-year">1999–2004</div>
+        <div class="tl-event">Web dinámica: PHP, MySQL y las dot-com</div>
+        <p class="tl-detail">La combinación PHP + MySQL permite crear páginas generadas dinámicamente desde bases de datos. Nacen portales, tiendas en línea y redes sociales primitivas. La burbuja dot-com explota en 2000, pero deja una infraestructura web sólida y millones de usuarios.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Web 2.0</div>
+        <div class="tl-year">2004–2008</div>
+        <div class="tl-event">AJAX, redes sociales y contenido generado por usuarios</div>
+        <p class="tl-detail">Google Maps (2005) demuestra el poder de AJAX al cargar mapas sin recargar la página. Facebook, YouTube y Twitter nacen en este período. WordPress democratiza la creación de blogs. La web deja de ser solo lectura para convertirse en una plataforma participativa.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Mobile & HTML5</div>
+        <div class="tl-year">2007–2014</div>
+        <div class="tl-event">iPhone, responsive design y HTML5</div>
+        <p class="tl-detail">Steve Jobs presenta el iPhone en 2007 sin soporte para Flash, apostando por estándares abiertos. En 2010 Ethan Marcotte acuña "Responsive Web Design". El W3C finaliza HTML5 en 2014, trayendo video nativo, canvas, geolocalización, web workers y almacenamiento local.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Frameworks</div>
+        <div class="tl-year">2013–2017</div>
+        <div class="tl-event">La era de los frameworks modernos</div>
+        <p class="tl-detail">React (Facebook, 2013), Angular 2 (Google, 2016) y Vue.js (Evan You, 2014) revolucionan el desarrollo frontend con el concepto de componentes reutilizables y DOM virtual. Node.js lleva JavaScript al servidor. npm se convierte en el mayor registro de paquetes del mundo.</p>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-tag">Web 3.0+</div>
+        <div class="tl-year">2019–Hoy</div>
+        <div class="tl-event">PWAs, WebAssembly, Edge Computing e IA</div>
+        <p class="tl-detail">Las Progressive Web Apps borran la línea entre web y apps nativas. WebAssembly permite ejecutar código de alta performance en el navegador. La IA generativa y los LLMs están transformando la manera en que se crean y consumen las páginas web, inaugurando una nueva era.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ANATOMIA VISUAL -->
+<section id="anatomia">
+  <div class="container">
+    <div class="section-label">05 — Visual</div>
+    <h2 class="section-title reveal">Anatomía <span>Visual</span> de una Página</h2>
+    <div class="anatomy-wrapper">
+      <div class="browser-mock reveal">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <div class="dot r"></div>
+            <div class="dot y"></div>
+            <div class="dot g"></div>
+          </div>
+          <div class="browser-url">🔒 https://ejemplo.com/pagina</div>
+        </div>
+        <div class="browser-content">
+          <div class="page-header-mock">
+            <div class="mock-logo"></div>
+            <div class="mock-nav-items">
+              <div class="mock-nav-item"></div>
+              <div class="mock-nav-item"></div>
+              <div class="mock-nav-item"></div>
+            </div>
+          </div>
+          <div class="page-hero-mock">
+            <div class="mock-h1"></div>
+            <div class="mock-sub"></div>
+            <div class="mock-btn">Llamada a acción</div>
+          </div>
+          <div class="page-body-mock">
+            <div class="mock-card">
+              <div class="mock-img"></div>
+              <div class="mock-text-line"></div>
+              <div class="mock-text-line short"></div>
+            </div>
+            <div class="mock-card">
+              <div class="mock-img"></div>
+              <div class="mock-text-line"></div>
+              <div class="mock-text-line short"></div>
+            </div>
+            <div class="mock-card">
+              <div class="mock-img"></div>
+              <div class="mock-text-line"></div>
+              <div class="mock-text-line short"></div>
+            </div>
+          </div>
+          <div class="page-footer-mock">
+            <div class="mock-footer-col"><div class="mock-footer-line"></div><div class="mock-footer-line" style="width:70%"></div></div>
+            <div class="mock-footer-col"><div class="mock-footer-line"></div><div class="mock-footer-line" style="width:60%"></div></div>
+            <div class="mock-footer-col"><div class="mock-footer-line"></div><div class="mock-footer-line" style="width:80%"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="anatomy-legend reveal">
+        <div class="legend-item">
+          <div class="legend-color" style="background:#2c3e6b;"></div>
+          <div><div class="legend-label">🏛️ Header / Navegación</div><div class="legend-text">Cabecera persistente con el logotipo de la marca, menú de navegación principal y llamadas de acción secundarias. Suele ser &lt;header&gt; + &lt;nav&gt;.</div></div>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background:#1a1f3c;"></div>
+          <div><div class="legend-label">🌟 Hero / Banner principal</div><div class="legend-text">Primera sección visible al cargar. Captura la atención, comunica la propuesta de valor y guía al usuario con una llamada a la acción (CTA) prominente.</div></div>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background:#f0ede6;"></div>
+          <div><div class="legend-label">📰 Contenido Principal &lt;main&gt;</div><div class="legend-text">El cuerpo de la página: artículos, tarjetas, grids de productos, formularios o cualquier contenido específico de esa URL. Debe haber un solo &lt;main&gt; por página.</div></div>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background:#2c2c3e;"></div>
+          <div><div class="legend-label">📋 Footer / Pie de página</div><div class="legend-text">Información secundaria: enlaces legales, mapa del sitio, datos de contacto, redes sociales y copyright. Elemento &lt;footer&gt; al final del &lt;body&gt;.</div></div>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background:var(--accent);"></div>
+          <div><div class="legend-label">🔒 Barra de dirección (URL)</div><div class="legend-text">El navegador muestra la URL actual, el estado de seguridad HTTPS y los controles de navegación. Es parte del "chrome" del navegador, no del documento HTML.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="container">
+    <div class="section-label">06 — La Web en Números</div>
+    <h2 class="section-title reveal">La Web <span>Hoy</span></h2>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num">1.9<span class="stat-unit">B</span></div>
+        <div class="stat-label">Sitios web activos en Internet</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">5.4<span class="stat-unit">B</span></div>
+        <div class="stat-label">Usuarios de Internet en el mundo</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">65<span class="stat-unit">%</span></div>
+        <div class="stat-label">Tráfico web desde dispositivos móviles</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num">96<span class="stat-unit">%</span></div>
+        <div class="stat-label">De webs usan JavaScript</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPOS -->
+<section id="tipos">
+  <div class="container">
+    <div class="section-label">07 — Clasificación</div>
+    <h2 class="section-title reveal">Tipos de <span>Páginas Web</span></h2>
+    <div class="tipos-grid">
+      <div class="tipo-card c1 reveal">
+        <div class="tipo-icon">📄</div>
+        <div class="tipo-title c1">Estáticas</div>
+        <p>Archivos HTML fijos que se sirven tal como están. Rápidas, seguras y fáciles de hospedar. Ideales para portfolios, landing pages y documentación. Usadas con generadores como Hugo, Astro o Jekyll.</p>
+      </div>
+      <div class="tipo-card c2 reveal">
+        <div class="tipo-icon">⚙️</div>
+        <div class="tipo-title c2">Dinámicas</div>
+        <p>Generan contenido en tiempo real desde bases de datos según las acciones del usuario. WordPress, e-commerce, redes sociales. Usan PHP, Python, Node.js o Ruby en el servidor.</p>
+      </div>
+      <div class="tipo-card c3 reveal">
+        <div class="tipo-icon">🛒</div>
+        <div class="tipo-title c3">E-Commerce</div>
+        <p>Especializadas en ventas en línea con catálogos de productos, carrito de compras, pasarelas de pago y gestión de inventario. Shopify, WooCommerce y Magento son plataformas líderes.</p>
+      </div>
+      <div class="tipo-card c4 reveal">
+        <div class="tipo-icon">📱</div>
+        <div class="tipo-title c4">Progressive Web Apps</div>
+        <p>Páginas web que se comportan como aplicaciones nativas. Funcionan sin conexión (offline), se instalan en el dispositivo, reciben notificaciones push y acceden a hardware como la cámara.</p>
+      </div>
+      <div class="tipo-card c5 reveal">
+        <div class="tipo-icon">🎮</div>
+        <div class="tipo-title c5">Single Page Apps (SPA)</div>
+        <p>Una sola página HTML que carga una vez y actualiza el contenido dinámicamente con JavaScript sin recargar. Twitter, Gmail y Google Maps son SPAs. Usan React, Vue o Angular.</p>
+      </div>
+      <div class="tipo-card c6 reveal">
+        <div class="tipo-icon">📰</div>
+        <div class="tipo-title c6">Blogs &amp; CMS</div>
+        <p>Sitios orientados a publicación de contenido editorial con gestión centralizada. WordPress alimenta el 43% de todos los sitios web. Otros CMS populares: Ghost, Drupal, Joomla y Sanity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Web<span style="color:var(--accent2)">.</span>Dev</div>
+  <p class="footer-sub">Conceptos · Estructura · Historia · Tecnología</p>
+  <div class="footer-divider"></div>
+  <p class="footer-copy"></p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
